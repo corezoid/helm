@@ -451,7 +451,7 @@ https://doc.corezoid.com/docs/release-notes
 
 ### Improvements
 
-#### 1. Fixed the vulnerability of possible CRLF (Carriage Return Line Feed) injection for stealing user data.
+#### 1. Security patch.
 #### 2. Fixed the issue of sending duplicates of Corezoid password reset email notifications.
 
 
