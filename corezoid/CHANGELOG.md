@@ -194,7 +194,7 @@ https://doc.corezoid.com/docs/release-notes
   - Code node library: Lodash v4.17.21 is now available.
   - Faster statistics collection: Batch query mechanism optimized to reduce lag.
   - Direct URL UX: Unchecking "Direct URL for tasks upload" now asks for confirmation instead of silently removing the URL.
-  - Security: Highcharts 4.2.5 vulnerability addressed.
+  - Security patch for Highcharts.
   - Call/Copy Process clarity: If an alias isn't found in the current stage, the UI now shows the current project and stage to aid troubleshooting.
   - Type auto-casting: Selecting math or unixtime auto-casts values to number.
   - Node target editing: project, stage, and conv fields can be edited independently without re-entering everything.
@@ -625,7 +625,7 @@ https://doc.corezoid.com/docs/release-notes
 - The “conv_title” method was removed from Corezoid API
 - The Aliases tab was moved to the Folders section of the workspace menu
 - Fixed a bug in the process Activity Monitor, which caused data not displaying for the finish date of a selected date range
-- jQuery library was updated to version 1.12.4, fixed the vulnerability of missing tokens to prevent CSRF attacks
+- jQuery library was updated to version 1.12.4, security patch
 - Changed the logic of the "create","obj":"invite" API method for inviting users to a company
 - When going through an API Call node, an empty task is passed as an object, not an array
 - The “Parent REF” task field that contains a parent process ref was added to the task info view in the process editor
@@ -773,12 +773,12 @@ Bugs fixes:
 ### Chart 0.12 [Corezoid 5.1.1]
 Improvements:
 - MAM-545: Prevent Username/Email Enumeration
-- MAM-546: Reflected XSS in API
+- MAM-546: security patch
 - MAM-547: Insufficient Session Timeout
 - MAM-550: Prevent Folder Name Information Disclosure
 - MAM-551: Prevent Admin Email Disclosure
-- MAM-561: Cross-Site Websocket Hijacking (CSWSH)
-- MAM-131: SSRF via Process can be used to leak AWS credentials or to access internal network
+- MAM-561: security patch
+- MAM-131: security patch
 
 ### Chart 0.11 [Corezoid 5.0]
 - MAM-577: Move capi memory limit values as a parameters into values.yaml
